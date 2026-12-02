@@ -1,0 +1,164 @@
+/* MacauLife — small custom layer on top of Tailwind utility classes */
+
+.view { display: none; }
+.view.active { display: block; }
+
+.tab-btn {
+  color: #64748b;
+}
+.tab-btn.active {
+  background: #17486b;
+  color: #fff;
+}
+.dark .tab-btn {
+  color: #94a3b8;
+}
+.dark .tab-btn.active {
+  background: #6fb3dd;
+  color: #0b1b24;
+}
+
+.lang-btn {
+  color: #64748b;
+}
+.lang-btn.active {
+  background: #17486b;
+  color: #fff;
+}
+.dark .lang-btn.active {
+  background: #6fb3dd;
+  color: #0b1b24;
+}
+
+.quick-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 1px solid rgb(226 232 240);
+  background: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-align: left;
+  transition: border-color .15s;
+}
+.quick-card:hover { border-color: #17486b; }
+.dark .quick-card {
+  background: rgb(30 41 59);
+  border-color: rgb(51 65 85);
+  color: #e2e8f0;
+}
+.dark .quick-card:hover { border-color: #6fb3dd; }
+
+.info-card {
+  border: 1px solid rgb(226 232 240);
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+.info-card h3 {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 0.3rem;
+}
+.dark .info-card {
+  background: rgb(30 41 59);
+  border-color: rgb(51 65 85);
+}
+.dark .info-card h3 { color: #94a3b8; }
+
+.muted { font-size: 0.78rem; color: #64748b; }
+.dark .muted { color: #94a3b8; }
+
+.label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+}
+.input {
+  font-size: 0.95rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.6rem;
+  border: 1px solid rgb(226 232 240);
+  background: #fff;
+  color: inherit;
+}
+.dark .input {
+  background: rgb(15 23 42);
+  border-color: rgb(51 65 85);
+}
+
+.link-card {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  border: 1px solid rgb(226 232 240);
+  background: #fff;
+  border-radius: 1rem;
+  padding: 0.9rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color .15s;
+}
+.link-card:hover { border-color: #17486b; }
+.dark .link-card {
+  background: rgb(30 41 59);
+  border-color: rgb(51 65 85);
+}
+.dark .link-card:hover { border-color: #6fb3dd; }
+.link-card .ic {
+  flex: none;
+  width: 34px; height: 34px;
+  border-radius: 0.6rem;
+  background: #f3dde6;
+  color: #b3285c;
+  display: flex; align-items: center; justify-content: center;
+}
+.dark .link-card .ic { background: #3a2430; color: #e8749c; }
+.link-card h4 { font-size: 0.88rem; font-weight: 700; }
+.link-card p { font-size: 0.76rem; color: #64748b; margin-top: 0.15rem; }
+.dark .link-card p { color: #94a3b8; }
+
+/* ---- Leaflet-specific ---- */
+#leaflet-map { background: #e2e8f0; }
+.dark #leaflet-map { background: #1e293b; }
+
+.route-hot-glow { filter: drop-shadow(0 0 4px rgba(225,29,72,.85)); }
+
+.bm-popup b { display: block; margin-bottom: 2px; }
+.bm-popup .connects { font-size: 0.72rem; color: #475569; margin-top: 4px; }
+.bm-popup .connects button {
+  display: inline-block;
+  margin: 2px 3px 0 0;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #17486b;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.68rem;
+  border: none;
+  cursor: pointer;
+}
+
+.leaflet-control-locate {
+  background: #fff;
+  width: 34px; height: 34px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.leaflet-control-locate svg { width: 18px; height: 18px; }
+
+tr.route-row { cursor: pointer; }
+tr.route-row:hover td { background: rgba(23,72,107,0.06); }
+tr.route-row.hot td { background: rgba(225,29,72,0.1); }
+.route-badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 30px; height: 22px; padding: 0 6px; border-radius: 6px;
+  background: #17486b; color: #fff; font-weight: 700; font-size: 0.78rem;
+}
